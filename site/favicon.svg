@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-labelledby="title">
+  <title id="title">Conecta Seguro APV</title>
+  <rect width="72" height="72" rx="15" fill="#191C1E"/>
+  <g transform="translate(-.7 4) scale(1.1)" fill="none" stroke="#FFBD22" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 6L49 12.4V28.2C49 39.4 42.2 49.7 32 55C21.8 49.7 15 39.4 15 28.2V12.4L32 6Z"/>
+    <path d="M23.5 35.5L26.7 28.8C27.2 27.8 28.1 27.1 29.2 27.1H34.8C35.9 27.1 36.8 27.8 37.3 28.8L40.5 35.5"/>
+    <path d="M22.5 35.5H41.5C42.3 35.5 43 36.2 43 37V38.4C43 39.2 42.3 39.9 41.5 39.9H22.5C21.7 39.9 21 39.2 21 38.4V37C21 36.2 21.7 35.5 22.5 35.5Z" stroke="none" fill="#FFBD22"/>
+    <path d="M26.5 39.5v1.6m11-1.6v1.6"/>
+  </g>
+  <g fill="#FF713D" transform="translate(49.7 9.5) scale(.19)">
+    <path d="M50 9a41 41 0 1 0 41 41H61a11 11 0 1 1-11-11z"/>
+    <circle cx="77" cy="23" r="14"/>
+  </g>
+</svg>
